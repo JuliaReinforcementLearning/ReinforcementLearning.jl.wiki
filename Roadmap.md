@@ -3,7 +3,7 @@
   - Some References:
     - Ray Rllib: https://github.com/ray-project/ray/blob/master/doc/source/rllib.rst
       - papers: Ray RLlib: http://proceedings.mlr.press/v80/liang18b.html Ray: https://arxiv.org/abs/1712.05889
-      - talks: Good Intro to distributed RL (first ~25 mins) then discussion of Ray RLlib, by two of the RLlib authors: https://www.youtube.com/watch?v=Y6feXBY6_XQ&t=0s&list=PLkFD6_40KJIxJMR-j5A1mkxK26gh_qg37&index=6 
+      - talks: Good Intro to distributed RL (first ~25 mins) then discussion of Ray RLlib (next ~15 mins, the rest of the talk is on imitation learning), by two of the RLlib authors: https://www.youtube.com/watch?v=Y6feXBY6_XQ&t=0s&list=PLkFD6_40KJIxJMR-j5A1mkxK26gh_qg37&index=6 
     - Ape-x: https://openreview.net/forum?id=H1Dy---0Z
       - uber single machine implementation: https://github.com/uber-research/ape-x
     - R2D2: Extension of Ape-x with recurrent networks: https://openreview.net/forum?id=r1lyTjAqYX
