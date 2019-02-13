@@ -9,6 +9,8 @@
     - R2D2: Extension of Ape-x with recurrent networks: https://openreview.net/forum?id=r1lyTjAqYX
     - IMPALA: https://icml.cc/Conferences/2018/Schedule?showEvent=3093
     - Uber Faster Neuro-evolution: https://eng.uber.com/accelerated-neuroevolution/
+- [ ] HyperParameter Optimisation
+- [ ] Support for easily deploying experiments
 - [ ] More environments
   - [ ] Bullet
   - [ ] Box2D
