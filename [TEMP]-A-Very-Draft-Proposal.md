@@ -166,4 +166,8 @@ end
 
 Hope this can inspire you guys to move on and figure out a more practical approach!
 
+TODO:
+
+- [ ] Add a simple scheduler and some test cases based on [Distributed](https://docs.julialang.org/en/v1/stdlib/Distributed/index.html). (2019-03-03)
+
 Cheers!
