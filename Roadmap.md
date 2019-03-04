@@ -10,6 +10,8 @@
     - R2D2: Extension of Ape-x with recurrent networks: https://openreview.net/forum?id=r1lyTjAqYX
     - IMPALA: https://icml.cc/Conferences/2018/Schedule?showEvent=3093
     - Uber Faster Neuro-evolution: https://eng.uber.com/accelerated-neuroevolution/
+    - DOPAMINE: A RESEARCH FRAMEWORK FOR DEEP REINFORCEMENT LEARNING. https://arxiv.org/pdf/1812.06110.pdf
+      Very Insightful!
 - [ ] HyperParameter Optimisation
 - [ ] Support for easily deploying experiments
 - [ ] More environments
