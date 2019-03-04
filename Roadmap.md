@@ -11,7 +11,7 @@
     - IMPALA: https://icml.cc/Conferences/2018/Schedule?showEvent=3093
     - Uber Faster Neuro-evolution: https://eng.uber.com/accelerated-neuroevolution/
     - DOPAMINE: A RESEARCH FRAMEWORK FOR DEEP REINFORCEMENT LEARNING. https://arxiv.org/pdf/1812.06110.pdf
-      Very Insightful!
+      > Conclusions. From the above taxonomy we conclude that there is a natural trade-off between simplicity and complexity in a deep RL research framework. The resulting choices empower some research objectives, possibly at the detriment of others. 
 - [ ] HyperParameter Optimisation
 - [ ] Support for easily deploying experiments
 - [ ] More environments
