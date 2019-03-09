@@ -12,6 +12,8 @@
     - Uber Faster Neuro-evolution: https://eng.uber.com/accelerated-neuroevolution/
     - DOPAMINE: A RESEARCH FRAMEWORK FOR DEEP REINFORCEMENT LEARNING. https://arxiv.org/pdf/1812.06110.pdf
       > Conclusions. From the above taxonomy we conclude that there is a natural trade-off between simplicity and complexity in a deep RL research framework. The resulting choices empower some research objectives, possibly at the detriment of others. 
+    - [facebookresearch/Horizon](https://github.com/facebookresearch/Horizon), [paper](https://research.fb.com/wp-content/uploads/2018/10/Horizon-Facebooks-Open-Source-Applied-Reinforcement-Learning-Platform.pdf?) Limited algorithms but well tested.
+    - [surreal](https://surreal.stanford.edu/), [code](https://github.com/SurrealAI/surreal), [paper](https://surreal.stanford.edu/img/surreal-corl2018.pdf) With Kubernetes integration. 
 - [ ] HyperParameter Optimisation
 - [ ] Support for easily deploying experiments
 - [ ] More environments
